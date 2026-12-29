@@ -1,0 +1,18 @@
+# Archivos temporales de Excel (bloqueo de archivo abierto)
+~$*.xlsx
+
+# Journal temporal de SQLite
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Caches de Python y herramientas
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+venv/
+mi_entorno/
+
+# Checkpoints de Jupyter
+.ipynb_checkpoints/

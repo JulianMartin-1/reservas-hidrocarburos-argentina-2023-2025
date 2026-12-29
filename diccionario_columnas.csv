@@ -1,0 +1,25 @@
+﻿columna,par,descripcion,unidad
+pet_p1,1,convencional | reservas comprobadas,Mm3
+gas_p1,1,convencional | reservas comprobadas,MMm3
+pet_p2,2,convencional | reservas probables,Mm3
+gas_p2,2,convencional | reservas probables,MMm3
+pet_p3,3,convencional | reservas posibles,Mm3
+gas_p3,3,convencional | reservas posibles,MMm3
+pet_p4,4,convencional | recursos contingentes,Mm3
+gas_p4,4,convencional | recursos contingentes,MMm3
+pet_p5,5,no convencional | reservas comprobadas,Mm3
+gas_p5,5,no convencional | reservas comprobadas,MMm3
+pet_p6,6,no convencional | reservas probables,Mm3
+gas_p6,6,no convencional | reservas probables,MMm3
+pet_p7,7,no convencional | reservas posibles,Mm3
+gas_p7,7,no convencional | reservas posibles,MMm3
+pet_p8,8,no convencional | recursos contingentes,Mm3
+gas_p8,8,no convencional | recursos contingentes,MMm3
+pet_p9,9,convencional + no convencional | reservas comprobadas,Mm3
+gas_p9,9,convencional + no convencional | reservas comprobadas,MMm3
+pet_p10,10,convencional + no convencional | reservas probables,Mm3
+gas_p10,10,convencional + no convencional | reservas probables,MMm3
+pet_p11,11,convencional + no convencional | reservas posibles,Mm3
+gas_p11,11,convencional + no convencional | reservas posibles,MMm3
+pet_p12,12,convencional + no convencional | recursos contingentes,Mm3
+gas_p12,12,convencional + no convencional | recursos contingentes,MMm3
